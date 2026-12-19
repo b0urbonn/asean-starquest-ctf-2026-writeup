@@ -14,6 +14,7 @@ Everything in this repo is the same book, in different formats:
 - `WRITEUP.md` — the full writeup, readable here on GitHub
 - `ASEAN_StarQuest_CTF_2026_My_Writeup.pdf` — the book as PDF (62 pages,
   with screenshots and charts)
+- `poc/` — one folder per challenge: walkthrough plus a runnable PoC script where the solve was preserved
 - `images/` — screenshots, charts, and challenge images used in the book
 
 Every challenge story is followed by a labeled PoC block: steps, payloads,

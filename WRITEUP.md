@@ -90,7 +90,7 @@ So: seven hours, one laptop, a scoreboard full of people across ASEAN, and me in
 
 I am Dale — Raphael Dale R. Ogbac, an educator at Marinduque State University, founder and team lead of Pixel6, and, on 19 December 2026, player raphaeldale.o in the ASEAN StarQuest CTF. The competition ran from 10:00 AM to 5:00 PM Philippine time. My rule for myself was simple, and I said it out loud more than once that day: no hints, ever — or at least tell me if one is used. None were.
 
-By about 11:18 AM I was at 17 of 24 challenges, with the scoreboard top at 4,500. Cryptography, reverse engineering, networking, and mobile security were already clean sweeps. Steganography and forensics were nearly there. Web exploitation was my weak spot — I admitted it myself: “d ako maalam” — and that honesty shaped the afternoon. I solved web challenges from my own terminal sessions, leaned on careful recon, and kept moving category to category instead of marrying one stuck challenge.
+By about 11:18 AM I was at 17 of 24 challenges, with the scoreboard top at 4,500. Cryptography, reverse engineering, networking, and mobile security were already clean sweeps. Steganography and forensics were nearly there. Web exploitation was where the remaining points were, and that shaped the afternoon. I solved web challenges from my own terminal sessions, leaned on careful recon, and kept moving category to category instead of marrying one stuck challenge.
 
 That breadth ended up being the whole story of my day. Jeopardy CTFs reward the player who can walk away from a stuck problem and go take the next flag instead of sulking. I parked things, came back, got fooled by decoys (more than once, lmao), and in the last hour I was still chasing Danny's Secret while the clock ate whatever margin I had left. The dead ends are in here too. Honestly, they're where I learned the most.
 
@@ -1470,7 +1470,7 @@ No flag. Unsolved.
 
 The competition started at 10:00 AM my time and I was nervous in a way I did not expect. I teach this stuff. I build apps. I have done CTFs before. But this one was individual, seven hours, and the scoreboard had players from across ASEAN on it. There was nobody to pass a challenge to when I got stuck. That part hit me early.
 
-The morning went better than I expected. Cryptography fell first, all three by about 10:11 AM, and that calmed me down a lot. By around 11:18 AM I was at 17 of 24 challenges and the top of the scoreboard was at 4,500. Reverse engineering, networking and mobile were done. I remember thinking, okay, maybe I actually belong here. Then web exploitation reminded me where I was weak. I said it myself that day, I am not good at web yet, and the afternoon was mostly me proving that and then slowly fixing it.
+The morning went better than I expected. Cryptography fell first, all three by about 10:11 AM, and that calmed me down a lot. By around 11:18 AM I was at 17 of 24 challenges and the top of the scoreboard was at 4,500. Reverse engineering, networking and mobile were done. I remember thinking, okay, maybe I actually belong here. Then I turned to web exploitation, and the afternoon was mostly working through that category one challenge at a time.
 
 Pacing was the hardest part to manage, not any single challenge. Every challenge I stayed on too long was time taken from three easier ones. Parking a problem felt like giving up, even when it was the right call. Chronos Anomaly only fell after I walked away from it. The Chemistry Teacher hunt was the opposite problem: I could not walk away, because part 1 was done and part 2 was one photograph of a street corner in Taipei. I checked about forty wrong corners. My eyes were tired, I was re-checking places I had already crossed off, and when BOSCH finally matched with about 52 minutes left, I mostly just laughed. Relief, not pride. That is the honest version.
 
@@ -1584,7 +1584,7 @@ Screenshots I took in the minutes after 5 PM, while my brain was still buzzing. 
 
 Score over time — steady climb all day. Parking stuck challenges and moving on is what this curve looks like.
 
-Category breakdown — pretty even across the board. Web was supposed to be my weak spot.
+Category breakdown — pretty even across the board, web included.
 
 Solve percentages — 26 solves, 3 fails on my profile. The three that got away keep me honest.
 
